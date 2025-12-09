@@ -1,4 +1,5 @@
 class User:
+    '''Допустим здесь изменения от первого пользователя(главного)'''
     def __init__(self, name: str, surname: str, id: int):
         self.name = name
         self.surname = surname
