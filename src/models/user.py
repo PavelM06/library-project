@@ -1,4 +1,5 @@
 class User:
+    '''Допустим здесь изменения в проекте от второго человека'''
     def __init__(self, name: str, surname: str, id: int):
         self.name = name
         self.surname = surname
